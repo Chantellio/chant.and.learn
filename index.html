@@ -49,14 +49,20 @@ nav .btn{padding:.55rem 1.1rem}
 .hero .tags a{flex:none;white-space:nowrap;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:2rem;padding:.35rem 1rem;font-weight:500}
 .hero .tags a:hover{border-color:var(--accent);color:var(--accent)}
 .hero .from{margin:1.75rem 0 0;color:var(--muted);font-size:1.05rem;line-height:1.65}
-.about2{display:grid;gap:2rem;align-items:start}
-.about-profile{display:grid;gap:1.75rem;min-width:0}
-.about-profile figure.me{max-width:none;width:100%}
-.about2 > div{min-width:0}
-@media(min-width:760px){.about2{grid-template-columns:.85fr 1.15fr;gap:3rem;align-items:center}}
-@media(max-width:759px){.about-profile figure.me{max-width:13rem}}
-.about2 p{margin:0 0 1rem;max-width:60ch}
-.about2 .facts{margin:0}
+.about2{display:grid;gap:1.5rem;align-items:center}
+.about2 > *{min-width:0}
+.about2 .about-intro p{margin:0 0 1rem;max-width:60ch}
+.about2 .about-intro p:last-child{margin-bottom:0}
+.about2 .facts{margin:0;grid-template-columns:repeat(2,minmax(0,1fr));gap:.75rem}
+.about2 .facts li{display:flex;align-items:center;justify-content:center;text-align:center}
+.about2 .rcm{margin:0;width:100%}
+@media(min-width:760px){
+  .about2{grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);column-gap:3rem;row-gap:2rem}
+  .about2 figure.me{width:100%;max-width:none}
+  .about2 .facts,.about2 .rcm{grid-column:1/-1}
+  .about2 .facts{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(max-width:420px){.about2 .facts{grid-template-columns:1fr}}
 .pill{display:inline-block;background:var(--sun);color:var(--sun-ink);font-weight:600;padding:.4rem 1rem;border-radius:2rem;margin-bottom:2rem}
 .hero h1{font-size:clamp(1.3rem,5.9vw,3.9rem);font-weight:800;letter-spacing:-.02em}
 .hero h1 .ln{display:block}
@@ -172,16 +178,14 @@ footer p{margin:.25rem 0}
 <div class="keys" id="keys" aria-hidden="true"></div>
 
 <section id="about"><div class="wrap about2">
-  <div class="about-profile">
   <figure class="me"><img src="photo.jpg" alt="Chantel smiling and making peace signs on a pebble beach" width="900" height="900"></figure>
-    <ul class="facts"><li>ARCT piano level with RCM</li><li>3 years of teaching experience</li><li>Mechanical Engineering, University of Waterloo</li><li>Fluent in French</li></ul>
-  </div>
-  <div>
+  <div class="about-intro">
     <h2>Hi, I’m Chantel</h2>
     <p>I’m a mechanical engineering student at the University of Waterloo and an accomplished pianist who has completed the ARCT, the Royal Conservatory of Music’s (RCM) advanced diploma. Over three years of teaching, I’ve guided students from their very first notes all the way to RCM exam preparation, shaping every lesson around the student’s goals, pace and age.</p>
     <p>Music is only part of what I offer. I also speak French, and my engineering training gives me a strong foundation in math and science, so I can break down tough ideas clearly and build real confidence. Whether you want to play your favourite tunes on the ukulele, succeed in a music exam or get ahead in class, I’ll build a plan that gets you there. Students of all ages are welcome.</p>
-    <div class="rcm"><h3>What is the RCM?</h3><p>The Royal Conservatory of Music (RCM) is a Canadian music education organization. Its graded levels, from Preparatory to Level 10, are a widely used way to track progress on an instrument, with an exam at each level. The ARCT (Associate of The Royal Conservatory) is the advanced diploma that follows Level 10.</p></div>
   </div>
+  <ul class="facts"><li>ARCT piano level with RCM</li><li>3 years of teaching experience</li><li>Mechanical Engineering, University of Waterloo</li><li>Fluent in French</li></ul>
+  <div class="rcm"><h3>What is the RCM?</h3><p>The Royal Conservatory of Music (RCM) is a Canadian music education organization. Its graded levels, from Preparatory to Level 10, are a widely used way to track progress on an instrument, with an exam at each level. The ARCT (Associate of The Royal Conservatory) is the advanced diploma that follows Level 10.</p></div>
 </div></section>
 
 <section id="subjects" style="padding-top:0"><div class="wrap">
@@ -234,7 +238,7 @@ footer p{margin:.25rem 0}
 var EM="chantandlearn@gmail.com";
 var DATA={
 music:{art:'m',note:"You’ll need your own instrument for music lessons.",items:[
-["Piano","From first notes to RCM exam prep, built on my ARCT training and three years of teaching."],
+["Piano","Build piano skills through personalized lessons, from favourite songs to RCM exam preparation."],
 ["Ukulele","Learn fun songs fast. A friendly first instrument for kids and adults, built around tunes you love."],
 ["Music theory","Reading, rhythm and harmony explained clearly, useful for RCM exams and for any instrument."]]},
 school:{art:'s',note:"Lessons come to your home.",items:[
