@@ -43,12 +43,14 @@ nav .btn{padding:.55rem 1.1rem}
 .hero{min-height:calc(100svh - 8rem);display:flex;align-items:center;padding:4rem 0;text-align:center;background:radial-gradient(60rem 28rem at 50% 0,color-mix(in srgb,var(--sun) 28%,transparent),transparent 70%)}
 .hero .wrap{width:100%}
 .hero h1{margin-inline:auto}
-.hero .lead{margin-inline:auto;max-width:48rem;text-wrap:balance}
-.hero .cta{justify-content:center}
+.hero .lead{margin:2.25rem auto 2rem;max-width:48rem;text-wrap:balance}
+.hero .cta{justify-content:center;align-items:stretch}
+.hero .cta .btn{display:inline-flex;align-items:center;justify-content:center;border:2px solid transparent}
+.hero .cta .btn.ghost{border-color:var(--ink)}
 .hero .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:2.75rem auto 0;padding-bottom:.25rem}
 .hero .tags a{flex:none;white-space:nowrap;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:2rem;padding:.35rem 1rem;font-weight:500}
 .hero .tags a:hover{border-color:var(--accent);color:var(--accent)}
-.hero .from{margin:1.75rem 0 0;color:var(--muted);font-size:1.05rem;line-height:1.65}
+.hero .from{margin:2rem 0 0;color:var(--muted);font-size:1.05rem;line-height:1.65}
 .about2{display:grid;gap:1.5rem;align-items:center}
 .about2 > *{min-width:0}
 .about2 .about-intro p{margin:0 0 1rem;max-width:60ch}
@@ -111,12 +113,17 @@ figure.me figcaption{position:absolute;left:-.5rem;bottom:1.25rem;background:var
 .art text{font-family:"Bricolage Grotesque",Figtree,sans-serif;font-weight:800;fill:var(--ink)}
 .note{color:var(--muted);font-size:.95rem;margin:1rem 0 0}
 
-.why{display:grid;gap:1.25rem}
-@media(min-width:760px){.why{grid-template-columns:repeat(3,1fr)}}
-.why div{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1.25rem}
-.why h3{font-size:1.3rem;color:var(--accent);margin-bottom:.4rem}
-.why p{margin:0;color:var(--muted);text-wrap:balance;min-height:3.3em}
-.lede{max-width:64ch;margin:0 0 1.5rem}
+ .why{display:grid;gap:2.25rem}
+@media(min-width:760px){.why{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.why div{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);border-radius:.4rem;padding:.7rem 1rem;font-size:.95rem;text-align:left;display:flex;flex-direction:column;justify-content:center}
+.why h3{font-size:1.05rem;color:var(--ink);margin-bottom:.4rem}
+.why p{margin:0;color:var(--muted)}
+.why-intro{display:grid;gap:1.5rem;margin-bottom:2.5rem;align-items:center}
+.why-intro > *{min-width:0}
+.why-intro .lede p{margin:0 0 1rem;max-width:60ch}
+.why-intro .lede p:last-child{margin-bottom:0}
+@media(min-width:760px){.why-intro{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:3rem}.why-intro figure.me{max-width:none;width:100%}}
+
 
 .trial{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;background:var(--sun);color:var(--sun-ink);border-radius:1.2rem;padding:1.5rem 1.75rem;margin-bottom:1.5rem}
 .trial div{flex:1 1 18rem}
@@ -209,7 +216,14 @@ footer p{margin:.25rem 0}
 
 <section id="why" style="padding-top:0"><div class="wrap">
   <h2>Why music and tutoring matter</h2>
-  <p class="lede">Learning an instrument builds focus, patience, memory and confidence, and gives you a creative outlet for life. Music theory sharpens pattern recognition that carries into math and science. One-on-one tutoring lets you ask the questions you might not ask in a full classroom, fill gaps in understanding, and build habits that make learning easier. At any age, steady, supportive practice leads to real progress.</p>
+  <div class="why-intro">
+    <div class="lede">
+      <p>Learning an instrument builds focus, patience, memory and confidence while providing a creative outlet for life. Music encourages self-expression and discipline. Whether learning a favourite song or preparing for an exam, each achievement motivates students to keep learning.</p>
+      <p>One-on-one tutoring creates a supportive environment where students feel comfortable asking questions and making mistakes. Working at their own pace helps them fill gaps in understanding, develop effective study habits and build confidence beyond the classroom.</p>
+      <p>Everyone learns differently, so lessons are adapted to each student's interests, strengths and goals. Whether exploring a new hobby or improving academic performance, personalized guidance makes learning enjoyable and helps develop skills that last a lifetime.</p>
+    </div>
+    <figure class="me"><img src="photo2.jpg" alt="A stack of open books" width="1090" height="742" loading="lazy"></figure>
+  </div>
   <div class="why"><div><h3>Confidence</h3><p>Small wins every week help students believe in themselves.</p></div><div><h3>Better focus</h3><p>Practice builds attention and memory that help in every class.</p></div><div><h3>Skills for life</h3><p>An instrument or a language stays with you at any age.</p></div></div>
 </div></section>
 
