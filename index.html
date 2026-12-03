@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chant&amp;Learn | Music Lessons &amp; Tutoring</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f6f8fc;--surface:#fff;--ink:#14213d;--muted:#4a5775;--line:#d9e0ee;--accent:#1b7f6b;--accent-ink:#fff;--sun:#f4b942;--sun-ink:#14213d;--key:#fff;--bk:#14213d;box-sizing:border-box;padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0e1424;--surface:#172038;--ink:#eef2fb;--muted:#aab5d0;--line:#2a3555;--accent:#4fd1b0;--accent-ink:#0e1424;--key:#e9edf7;--bk:#05080f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0e1424;--surface:#172038;--ink:#eef2fb;--muted:#aab5d0;--line:#2a3555;--accent:#4fd1b0;--accent-ink:#0e1424;--key:#e9edf7;--bk:#05080f}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.0625rem/1.65 Figtree,system-ui,-apple-system,"Segoe UI",sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+h1,h2,h3{font-family:"Bricolage Grotesque",Figtree,system-ui,sans-serif;line-height:1.1;margin:0}
+a{color:var(--accent)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.wrap{max-width:64rem;margin:0 auto;padding:0 1.25rem}
+section{padding:4rem 0}
+h2{font-size:clamp(2rem,5vw,3rem);margin-bottom:.6rem;letter-spacing:-.01em}
+.sub{color:var(--muted);max-width:56ch;margin:0 0 2rem}
+.btn{display:inline-block;border:0;cursor:pointer;font:600 1rem Figtree,sans-serif;background:var(--accent);color:var(--accent-ink);text-decoration:none;padding:.9rem 1.6rem;border-radius:.7rem}
+.btn:hover{filter:brightness(1.1)}
+.btn.sun{background:var(--sun);color:var(--sun-ink)}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:40;background:var(--surface);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;gap:1.25rem;height:4rem}
+.brand{display:flex;align-items:center;gap:.6rem;font:800 1.4rem "Bricolage Grotesque",sans-serif;letter-spacing:-.01em;color:var(--ink);text-decoration:none;margin-right:auto}
+.brand svg{width:2.4rem;height:2.4rem;flex:none}
+.brand i{font-style:normal;color:var(--accent)}
+nav a.l{color:var(--ink);text-decoration:none;font-weight:500}
+nav a.l:hover{color:var(--accent)}
+nav .btn{padding:.55rem 1.1rem}
+@media(max-width:700px){nav a.l{display:none}}
+
+.hero{min-height:calc(100svh - 8rem);display:flex;align-items:center;padding:4rem 0;text-align:center;background:radial-gradient(60rem 28rem at 50% 0,color-mix(in srgb,var(--sun) 28%,transparent),transparent 70%)}
+.hero .wrap{width:100%}
+.hero h1{margin-inline:auto}
+.hero .lead{margin-inline:auto;max-width:48rem;text-wrap:balance}
+.hero .cta{justify-content:center}
+.hero .tags{display:flex;flex-wrap:nowrap;justify-content:safe center;gap:.5rem;margin:2.75rem auto 0;overflow-x:auto;padding-bottom:.25rem}
+.hero .tags a{flex:none;white-space:nowrap;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:2rem;padding:.35rem 1rem;font-weight:500}
+.hero .tags a:hover{border-color:var(--accent);color:var(--accent)}
+.hero .from{margin:1.75rem 0 0;color:var(--muted)}
+.about2{display:grid;gap:3rem;align-items:center}
+@media(min-width:760px){.about2{grid-template-columns:.85fr 1.15fr}}
+.about2 p{margin:0 0 1rem;max-width:60ch}
+.about2 .facts{margin-top:1.25rem}
+.pill{display:inline-block;background:var(--sun);color:var(--sun-ink);font-weight:600;padding:.4rem 1rem;border-radius:2rem;margin-bottom:2rem}
+.hero h1{font-size:clamp(1.3rem,5.9vw,3.9rem);font-weight:800;letter-spacing:-.02em}
+.hero h1 .ln{display:block}
+.hero h1 .hl{background:linear-gradient(transparent 62%,var(--sun) 62%)}
+.lead{font-size:1.05rem;color:var(--muted);margin:2.25rem 0 2.5rem;max-width:34rem}
+.cta{display:flex;flex-wrap:wrap;gap:.75rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.75rem;margin-top:2.25rem;max-width:34rem}
+.stats div{background:var(--surface);border:1px solid var(--line);border-radius:.8rem;padding:.8rem;text-align:center;line-height:1.25}
+.stats b{display:block;font:800 1.5rem "Bricolage Grotesque",sans-serif;color:var(--accent)}
+.stats small{color:var(--muted);font-size:.85rem}
+figure.me{margin:0;position:relative;max-width:26rem;justify-self:center;width:100%}
+figure.me::before{content:"";position:absolute;inset:1rem -1rem -1rem 1rem;background:var(--sun);border-radius:1.5rem}
+figure.me img{position:relative;display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:1.5rem;border:5px solid var(--surface)}
+figure.me figcaption{position:absolute;left:-.5rem;bottom:1.25rem;background:var(--ink);color:var(--bg);padding:.6rem 1rem;border-radius:.7rem;font-weight:600;font-size:.95rem;line-height:1.3}
+
+.keys{display:flex;height:130px;position:relative;border-top:6px solid var(--ink);overflow:hidden}
+.keys i{flex:none;width:var(--kw,56px);background:var(--key);border:1px solid var(--line);border-top:0;border-radius:0 0 .4rem .4rem}
+.keys b{position:absolute;top:0;width:calc(var(--kw,56px)*.6);height:62%;background:var(--bk);border-radius:0 0 .3rem .3rem;transform:translateX(-50%)}
+
+.about{display:grid;gap:1.5rem}
+@media(min-width:760px){.about{grid-template-columns:1.2fr .8fr}}
+.about p{margin:0 0 1rem;max-width:60ch}
+.facts{list-style:none;margin:0;padding:0;display:grid;gap:.6rem}
+.facts li{background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent);padding:.7rem 1rem;border-radius:.4rem;font-weight:500}
+
+.tabs{display:inline-flex;background:var(--surface);border:2px solid var(--ink);border-radius:.9rem;padding:.25rem;margin-bottom:1.25rem}
+.tabs button{border:0;background:none;color:var(--ink);font:600 1rem Figtree,sans-serif;padding:.65rem 1.4rem;border-radius:.6rem;cursor:pointer}
+.tabs button[aria-selected="true"]{background:var(--ink);color:var(--bg)}
+.panel{display:grid;gap:1.5rem;background:var(--surface);border:1px solid var(--line);border-radius:1.2rem;padding:1.5rem;border-top:6px solid var(--accent)}
+.panel.school{border-top-color:var(--sun)}
+@media(min-width:760px){.panel{grid-template-columns:.9fr 1.1fr;align-items:center}}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.chips button{font:600 1rem Figtree,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:2rem;padding:.45rem 1.1rem;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.detail h3{font-size:1.7rem;margin-bottom:.4rem}
+.detail p{margin:0 0 1rem}
+#dt{min-height:3.3em;text-wrap:balance}
+.art{width:100%;height:auto;display:block}
+.art .a{fill:var(--accent)}.art .s{fill:var(--sun)}.art .i{fill:var(--ink)}
+.art .ls{stroke:var(--ink);fill:none;stroke-width:1.5}.art .la{stroke:var(--accent);fill:none;stroke-width:2}
+.art .k{fill:var(--key);stroke:var(--line)}
+.art text{font-family:"Bricolage Grotesque",Figtree,sans-serif;font-weight:800;fill:var(--ink)}
+.note{color:var(--muted);font-size:.95rem;margin:1rem 0 0}
+
+.why{display:grid;gap:1.25rem}
+@media(min-width:760px){.why{grid-template-columns:repeat(3,1fr)}}
+.why div{background:var(--surface);border:1px solid var(--line);border-radius:1rem;padding:1.25rem}
+.why h3{font-size:1.3rem;color:var(--accent);margin-bottom:.4rem}
+.why p{margin:0;color:var(--muted);text-wrap:balance;min-height:3.3em}
+.lede{max-width:64ch;margin:0 0 1.5rem}
+
+.trial{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 2rem;background:var(--sun);color:var(--sun-ink);border-radius:1.2rem;padding:1.5rem 1.75rem;margin-bottom:1.5rem}
+.trial div{flex:1 1 18rem}
+.trial h3{font-size:1.9rem}
+.trial p{margin:.3rem 0 0}
+.trial .btn{background:var(--sun-ink);color:#fff}
+.picker{background:var(--surface);border:1px solid var(--line);border-radius:1.2rem;padding:1.5rem;display:grid;gap:1.5rem}
+@media(min-width:760px){.picker{grid-template-columns:1fr 1fr;align-items:center}}
+.seg{display:grid;gap:.6rem}
+.seg button{display:flex;justify-content:space-between;align-items:center;font:600 1.1rem Figtree,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:.8rem;padding:.9rem 1.1rem;cursor:pointer;text-align:left}
+.seg button span{color:var(--muted);font-weight:500}
+.seg button[aria-pressed="true"]{border-color:var(--accent);box-shadow:inset 0 0 0 2px var(--accent)}
+.out{text-align:center;background:var(--bg);border-radius:1rem;padding:1.5rem}
+.price{font:800 4.5rem/1 "Bricolage Grotesque",sans-serif;color:var(--accent)}
+.out .for{font-weight:600;margin:.5rem 0}
+.out .est{color:var(--muted);margin:0 0 1.25rem}
+
+.contact{background:var(--ink);color:var(--bg);border-radius:1.5rem;padding:clamp(1.5rem,5vw,3rem);text-align:center}
+.contact h2{color:var(--sun)}
+.contact p{margin:0 auto 1.25rem;max-width:44ch}
+.email{display:block;font:800 clamp(1.2rem,5vw,2.2rem) "Bricolage Grotesque",sans-serif;color:#fff;word-break:break-all;margin-bottom:1.5rem}
+.contact .cta{justify-content:center}
+.contact .btn.ghost{color:#fff;border-color:#fff}
+footer{padding:2.5rem 0 3.5rem;color:var(--muted);font-size:.95rem;text-align:center;border-top:1px solid var(--line)}
+footer .brand{justify-content:center;margin:0 0 .75rem;font-size:1.7rem}
+footer .brand svg{width:3rem;height:3rem}
+footer p{margin:.25rem 0}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.rcm{margin-top:1.25rem;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--sun);border-radius:.4rem;padding:1rem 1.1rem}
+.rcm h3{font-size:1.15rem;margin-bottom:.35rem}
+.rcm p{margin:0;font-size:.98rem;color:var(--muted)}
+.contact{background:#14213d;color:#eef2fb}
+.contact h2{color:#f4b942}
+.form{display:grid;gap:1rem;max-width:40rem;margin:1.75rem auto 0;text-align:left}
+.form .row{display:grid;gap:1rem}
+@media(min-width:620px){.form .row{grid-template-columns:1fr 1fr}}
+.form label{display:grid;gap:.35rem;font-weight:600}
+.form input,.form textarea{font:1rem Figtree,sans-serif;padding:.8rem 1rem;border-radius:.6rem;border:2px solid transparent;background:#fff;color:#14213d;width:100%}
+.form textarea{min-height:6.5rem;resize:vertical}
+.form .btn{justify-self:start}
+.status{margin:1rem 0 0;min-height:1.5rem;text-align:left;max-width:40rem;margin-inline:auto}
+.status a{color:#f4b942}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="logo" viewBox="0 0 40 40"><circle cx="20" cy="20" r="20" style="fill:var(--accent)"/><ellipse cx="15" cy="26" rx="5.2" ry="3.8" transform="rotate(-20 15 26)" style="fill:var(--accent-ink)"/><rect x="18.6" y="9" width="2.4" height="17" style="fill:var(--accent-ink)"/><path d="M21 9C27 11 29.5 14.5 28.5 20C26.5 16.5 24 15.5 21 15Z" style="fill:var(--accent-ink)"/><path d="M8.5 33Q14.5 30 20 33Q25.5 30 31.5 33" style="fill:none;stroke:#f4b942;stroke-width:2.4;stroke-linecap:round"/></symbol></svg>
+<nav><div class="wrap">
+  <a class="brand" href="#top" aria-label="Chant&amp;Learn, back to top"><svg aria-hidden="true"><use href="#logo"/></svg><span>Chant<i>&amp;</i>Learn</span></a>
+  <a class="l" href="#about">About</a><a class="l" href="#subjects">Subjects</a><a class="l" href="#rates">Rates</a><a class="l" href="#contact">Contact</a>
+  <a class="btn sun" data-book href="#contact">Free trial</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <span class="pill">First 30-minute lesson is free</span>
+  <h1><span class="ln">Piano, ukulele and tutoring</span><span class="ln">that <span class="hl">comes to you</span></span></h1>
+  <p class="lead">One-on-one lessons for all ages, taught at your home. Piano, ukulele and music theory, plus French, math, science and physics.</p>
+  <div class="cta"><a class="btn" data-book href="#contact">Book your free trial</a><a class="btn ghost" href="#rates">See rates</a></div>
+  <p class="from">Lessons from $35. We come to you.</p>
+  <div class="tags"><a href="#subjects">Piano</a><a href="#subjects">Ukulele</a><a href="#subjects">Music theory</a><a href="#subjects">French</a><a href="#subjects">Math</a><a href="#subjects">Science</a><a href="#subjects">Physics</a></div>
+</div></header>
+
+<div class="keys" id="keys" aria-hidden="true"></div>
+
+<section id="about"><div class="wrap about2">
+  <figure class="me"><img src="photo.jpg" alt="Chantel smiling and making peace signs on a pebble beach" width="900" height="900"></figure>
+  <div>
+    <h2>Hi, I’m Chantel</h2>
+    <p>I’m a mechanical engineering student at the University of Waterloo and an accomplished pianist who has completed the ARCT, the Royal Conservatory of Music’s advanced diploma. Over three years of teaching, I’ve guided students from their very first notes all the way to RCM exam preparation, shaping every lesson around the student’s goals, pace and age.</p>
+    <p>Music is only part of what I offer. I also speak French, and my engineering training gives me a strong foundation in math, science and physics, so I can break down tough ideas clearly and build real confidence. Whether you want to play your favourite tunes on the ukulele, succeed in a music exam or get ahead in class, I’ll build a plan that gets you there. Students of all ages are welcome.</p>
+    <ul class="facts"><li>ARCT piano, Royal Conservatory of Music</li><li>3 years of teaching experience</li><li>Mechanical engineering, University of Waterloo</li><li>Speaks French</li></ul>
+    <div class="rcm"><h3>What is the RCM?</h3><p>The Royal Conservatory of Music (RCM) is a Canadian music education organization. Its graded levels, from Preparatory to Level 10, are a widely used way to track progress on an instrument, with an exam at each level. The ARCT (Associate of The Royal Conservatory) is the advanced diploma that follows Level 10.</p></div>
+  </div>
+</div></section>
+
+<section id="subjects" style="padding-top:0"><div class="wrap">
+  <h2>What would you like to learn?</h2>
+  <p class="sub">Pick a subject to see how lessons work.</p>
+  <div class="tabs" role="tablist"><button role="tab" id="t-music" aria-selected="true" data-tab="music">Music</button><button role="tab" id="t-school" aria-selected="false" data-tab="school">Tutoring</button></div>
+  <div class="panel" id="panel">
+    <div id="artbox"><svg class="art" viewBox="0 0 320 110" role="img" aria-label="Illustration of a ukulele, music notes and piano keys">
+<g transform="translate(55 55) rotate(25) scale(.72) translate(0 11)"><rect class="i" x="-6" y="-78" width="14" height="14" rx="3"/><rect class="i" x="-4" y="-64" width="10" height="60"/><ellipse class="a" cx="1" cy="8" rx="17" ry="15"/><ellipse class="a" cx="1" cy="34" rx="23" ry="21"/><circle class="i" cx="1" cy="28" r="6"/><path class="ls" d="M-1 -64V50M3 -64V50" style="stroke:var(--sun)"/></g>
+<ellipse class="i" cx="142" cy="82" rx="10" ry="7"/><rect class="i" x="150" y="32" width="3" height="50"/>
+<ellipse class="i" cx="178" cy="74" rx="10" ry="7"/><rect class="i" x="186" y="24" width="3" height="50"/><path class="i" d="M150 32L189 24V32L150 40Z"/>
+<rect class="k" x="229" y="22" width="18" height="72"/><rect class="k" x="247" y="22" width="18" height="72"/><rect class="k" x="265" y="22" width="18" height="72"/><rect class="k" x="283" y="22" width="18" height="72"/>
+<rect class="i" x="241" y="22" width="12" height="44"/><rect class="i" x="259" y="22" width="12" height="44"/><rect class="s" x="277" y="22" width="12" height="44"/></svg></div>
+    <div class="detail"><div class="chips" id="chips"></div><h3 id="dn"></h3><p id="dt"></p><a class="btn" id="db" data-book href="#contact">Book a free trial</a><p class="note" id="dnote"></p></div>
+  </div>
+</div></section>
+
+<section id="why" style="padding-top:0"><div class="wrap">
+  <h2>Why music and tutoring matter</h2>
+  <p class="lede">Learning an instrument builds focus, patience, memory and confidence, and gives you a creative outlet for life. Music theory sharpens pattern recognition that carries into math and science. One-on-one tutoring lets you ask the questions you might not ask in a full classroom, fill gaps in understanding, and build habits that make learning easier. At any age, steady, supportive practice leads to real progress.</p>
+  <div class="why"><div><h3>Confidence</h3><p>Small wins every week help students believe in themselves.</p></div><div><h3>Better focus</h3><p>Practice builds attention and memory that help in every class.</p></div><div><h3>Skills for life</h3><p>An instrument or a language stays with you at any age.</p></div></div>
+</div></section>
+
+<section id="rates" style="padding-top:0"><div class="wrap">
+  <h2>Simple, honest rates</h2>
+  <p class="sub">Choose a lesson length to see the price.</p>
+  <div class="trial"><div><h3>Try a free 30-minute lesson</h3><p>Any subject, no commitment. See if we’re a good fit.</p></div><a class="btn" data-book href="#contact">Claim my free trial</a></div>
+  <div class="picker">
+    <div class="seg" id="seg"></div>
+    <div class="out"><div class="price" id="price"></div><div class="for" id="for"></div><p class="est" id="est"></p><a class="btn" data-book href="#contact">Book this lesson</a></div>
+  </div>
+  <p class="note">Beginners usually start with 30 minutes a week; more advanced students do best with 1 hour a week. Lessons come to your home. For music lessons, you provide your own instrument.</p>
+</div></section>
+
+<section id="contact" style="padding-top:0"><div class="wrap"><div class="contact">
+  <h2>Book your free trial lesson</h2>
+  <p>Fill in your details and when you’re free. I’ll get back to you to set up your first 30 minutes, free of charge.</p>
+  <form class="form" id="form">
+    <div class="row"><label>First name<input name="first" autocomplete="given-name" required></label><label>Last name<input name="last" autocomplete="family-name" required></label></div>
+    <div class="row"><label>Email<input name="email" type="email" autocomplete="email" required></label><label>Phone number<input name="phone" type="tel" autocomplete="tel" required></label></div>
+    <label>Availability for a trial lesson<textarea name="avail" placeholder="For example: weekday evenings after 5 pm, or Saturday mornings" required></textarea></label>
+    <button class="btn sun" type="submit">Request my free trial</button>
+  </form>
+  <p class="status" id="status" aria-live="polite"></p>
+</div></div></section>
+<footer><div class="wrap"><a class="brand" href="#top" aria-label="Chant&amp;Learn, back to top"><svg aria-hidden="true"><use href="#logo"/></svg><span>Chant<i>&amp;</i>Learn</span></a><p>Music lessons and tutoring, taught at your home.</p><p>Students of all ages welcome. © 2026 Chant&amp;Learn</p></div></footer>
+
+<script>
+var EM="chantandlearn@gmail.com";
+var DATA={
+music:{art:'m',note:"You’ll need your own instrument for music lessons.",items:[
+["Piano","From first notes to RCM exam prep, built on my ARCT training and three years of teaching."],
+["Ukulele","Learn fun songs fast. A friendly first instrument for kids and adults, built around tunes you love."],
+["Music theory","Reading, rhythm and harmony explained clearly, useful for RCM exams and for any instrument."]]},
+school:{art:'s',note:"Lessons come to your home.",items:[
+["French","Conversation practice, grammar and homework help with a French speaker, for beginners and up."],
+["Math","Step-by-step help until the ideas click, so you understand the why and not just the answers."],
+["Science","Clear explanations and practice for school science courses, from homework to test preparation."],
+["Physics","Concepts and problem solving explained clearly, taught by a mechanical engineering student."]]}};
+var ARTS={m:document.getElementById("artbox").innerHTML,s:`<svg class="art" viewBox="0 0 320 110" role="img" aria-label="Illustration of a French greeting, an atom and math and physics formulas">
+<rect class="s" x="8" y="14" width="112" height="46" rx="14"/><path class="s" d="M30 58L24 78L50 58Z"/><text x="64" y="45" font-size="20" text-anchor="middle" style="fill:#14213d">Bonjour!</text>
+<g transform="translate(180 62)"><ellipse class="la" rx="36" ry="12"/><ellipse class="la" rx="36" ry="12" transform="rotate(60)"/><ellipse class="la" rx="36" ry="12" transform="rotate(120)"/><circle class="a" r="6"/></g>
+<text x="238" y="48" font-size="28">π r²</text><text x="238" y="90" font-size="22">F = ma</text></svg>`};
+var RATES=[[30,35,"Best for beginners, once a week"],[45,50,"A steady step up as you progress"],[60,65,"Best for advanced students, once a week"]];
+var st={tab:"music",sub:"Piano",len:30};
+function $(i){return document.getElementById(i)}
+function mail(){}
+function drawSub(){
+  var d=DATA[st.tab];$("chips").innerHTML="";
+  d.items.forEach(function(it){
+    var b=document.createElement("button");b.type="button";b.textContent=it[0];
+    b.setAttribute("aria-pressed",it[0]==st.sub);
+    b.onclick=function(){st.sub=it[0];st.t=1;drawSub()};
+    $("chips").appendChild(b);
+    if(it[0]==st.sub){$("dn").textContent=it[0];$("dt").textContent=it[1]}
+  });
+  $("dnote").textContent=d.note;$("db").textContent="Book a free "+st.sub+" trial";mail();
+}
+function setTab(t){
+  st.t=1;st.tab=t;st.sub=DATA[t].items[0][0];
+  $("t-music").setAttribute("aria-selected",t=="music");$("t-school").setAttribute("aria-selected",t=="school");
+  $("artbox").innerHTML=ARTS[DATA[t].art];$("panel").className="panel"+(t=="school"?" school":"");drawSub();
+}
+document.querySelectorAll("[data-tab]").forEach(function(b){b.onclick=function(){setTab(b.dataset.tab)}});
+function drawRates(){
+  $("seg").innerHTML="";
+  RATES.forEach(function(r){
+    var b=document.createElement("button");b.type="button";b.innerHTML=r[0]+" minutes <span>$"+r[1]+"</span>";
+    b.setAttribute("aria-pressed",r[0]==st.len);
+    b.onclick=function(){st.len=r[0];st.t=1;drawRates()};$("seg").appendChild(b);
+    if(r[0]==st.len){$("price").textContent="$"+r[1];$("for").textContent=r[2];$("est").textContent="About $"+(r[1]*4)+" for 4 weekly lessons"}
+  });mail();
+}
+var F=$("form");
+F.onsubmit=function(e){
+  e.preventDefault();
+  var d=new FormData(F),name=(d.get("first")+" "+d.get("last")).trim();
+  var r=RATES.filter(function(x){return x[0]==st.len})[0];
+  var subj="Free trial request from "+name;
+  var body="Hi Chantel,\n\nI’d like to book a free 30-minute trial lesson.\n\nName: "+name+"\nEmail: "+d.get("email")+"\nPhone: "+d.get("phone")+"\nAvailability: "+d.get("avail")+(st.t?"\nInterested in: "+st.sub+", "+st.len+"-minute lessons":"")+"\n";
+  var q="subject="+encodeURIComponent(subj)+"&body="+encodeURIComponent(body);
+  var s=$("status");
+  s.innerHTML='Almost done! Your email app should open with your request ready to send. If it doesn’t, <a id="gm" target="_blank" rel="noopener">send it with Gmail</a>.';
+  $("gm").href="https://mail.google.com/mail/?view=cm&to="+EM+"&"+q;
+  window.location.href="mailto:"+EM+"?"+q;
+};
+function keys(){var k=$("keys"),w=document.documentElement.clientWidth,kw=38,n=Math.ceil(w/kw)+1,h="",b="";
+  for(var i=0;i<n;i++){h+="<i></i>";var m=i%7;if(m==0||m==1||m==3||m==4||m==5)b+='<b style="left:'+((i+1)*kw)+'px"></b>';}
+  k.style.setProperty("--kw",kw+"px");k.innerHTML=h+b;}
+keys();window.addEventListener("resize",keys);
+drawSub();drawRates();
+</script>
+</body>
+</html>
