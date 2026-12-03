@@ -163,10 +163,23 @@ footer p{margin:.25rem 0}
 .form label{display:grid;gap:.35rem;font-weight:600}
 .form input,.form textarea{font:1rem Figtree,sans-serif;padding:.8rem 1rem;border-radius:.6rem;border:2px solid transparent;background:#fff;color:#14213d;width:100%}
 .form textarea{min-height:6.5rem;resize:vertical}
-.form .btn{justify-self:start}
-.status{margin:1rem 0 0;min-height:1.5rem;text-align:left;max-width:40rem;margin-inline:auto}
+.form .btn{justify-self:center}
+#contact .contact{margin-inline:auto;text-align:center;--contact-pad:clamp(1.5rem,5vw,3rem);padding-block:var(--contact-pad);padding-bottom:calc(var(--contact-pad) - .9rem)}
+#contact .contact > h2{margin-top:0}
+#contact .form{margin-bottom:0}
+#contact .form .btn{margin-bottom:0}
+#contact .status{margin:1rem auto 0;min-height:0;text-align:center;max-width:40rem}
+#contact .status:empty{display:none}
+#contact .contact:has(.status:not(:empty)){padding-bottom:var(--contact-pad)}
 .status a{color:#f4b942}
-@media(max-width:759px){figure.me{max-width:13rem;margin:0 auto}}
+ .mobile-about-title{display:none}
+@media(max-width:759px){
+  figure.me{max-width:13rem;margin:0 auto}
+  .about2 .mobile-about-title{display:block;margin:0}
+  .about2 .about-intro h2{display:none}
+  .why-intro figure.me{grid-row:1}
+  .about2 figure.me,.why-intro figure.me{margin-bottom:1rem}
+}
 </style>
 </head>
 <body>
@@ -189,6 +202,7 @@ footer p{margin:.25rem 0}
 <div class="keys" id="keys" aria-hidden="true"></div>
 
 <section id="about"><div class="wrap about2">
+  <h2 class="mobile-about-title">Hi, I’m Chantel</h2>
   <figure class="me"><img src="photo.jpg" alt="Chantel smiling and making peace signs on a pebble beach" width="900" height="900"></figure>
   <div class="about-intro">
     <h2>Hi, I’m Chantel</h2>
