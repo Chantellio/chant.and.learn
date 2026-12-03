@@ -42,7 +42,7 @@ nav .btn{padding:.55rem 1.1rem}
 .hero h1{margin-inline:auto}
 .hero .lead{margin-inline:auto;max-width:48rem;text-wrap:balance}
 .hero .cta{justify-content:center}
-.hero .tags{display:flex;flex-wrap:nowrap;justify-content:safe center;gap:.5rem;margin:2.75rem auto 0;overflow-x:auto;padding-bottom:.25rem}
+.hero .tags{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin:2.75rem auto 0;padding-bottom:.25rem}
 .hero .tags a{flex:none;white-space:nowrap;text-decoration:none;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:2rem;padding:.35rem 1rem;font-weight:500}
 .hero .tags a:hover{border-color:var(--accent);color:var(--accent)}
 .hero .from{margin:1.75rem 0 0;color:var(--muted)}
@@ -81,7 +81,7 @@ figure.me figcaption{position:absolute;left:-.5rem;bottom:1.25rem;background:var
 .panel{display:grid;gap:1.5rem;background:var(--surface);border:1px solid var(--line);border-radius:1.2rem;padding:1.5rem;border-top:6px solid var(--accent)}
 .panel.school{border-top-color:var(--sun)}
 @media(min-width:760px){.panel{grid-template-columns:.9fr 1.1fr;align-items:center}}
-.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1rem 0}.chips button{flex:1 1 auto;text-align:center}
 .chips button{font:600 1rem Figtree,sans-serif;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:2rem;padding:.45rem 1.1rem;cursor:pointer}
 .chips button[aria-pressed="true"]{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
 .detail h3{font-size:1.7rem;margin-bottom:.4rem}
@@ -156,10 +156,10 @@ footer p{margin:.25rem 0}
 <header class="hero" id="top"><div class="wrap">
   <span class="pill">First 30-minute lesson is free</span>
   <h1><span class="ln">Piano, ukulele and tutoring</span><span class="ln">that <span class="hl">comes to you</span></span></h1>
-  <p class="lead">One-on-one lessons for all ages, taught at your home. Piano, ukulele and music theory, plus French, math, science and physics.</p>
+  <p class="lead">One-on-one lessons for all ages, taught at your home. Piano, ukulele and music theory, plus French, math and sciences.</p>
   <div class="cta"><a class="btn" data-book href="#contact">Book your free trial</a><a class="btn ghost" href="#rates">See rates</a></div>
   <p class="from">Lessons from $35 at the comfort of your home</p>
-  <div class="tags"><a href="#subjects">Piano</a><a href="#subjects">Ukulele</a><a href="#subjects">Music theory</a><a href="#subjects">French</a><a href="#subjects">Math</a><a href="#subjects">Science</a><a href="#subjects">Physics</a></div>
+  <div class="tags"><a href="#subjects">Piano</a><a href="#subjects">Ukulele</a><a href="#subjects">Music theory</a><a href="#subjects">French</a><a href="#subjects">Math</a><a href="#subjects">Sciences</a></div>
 </div></header>
 
 <div class="keys" id="keys" aria-hidden="true"></div>
@@ -169,7 +169,7 @@ footer p{margin:.25rem 0}
   <div>
     <h2>Hi, I’m Chantel</h2>
     <p>I’m a mechanical engineering student at the University of Waterloo and an accomplished pianist who has completed the ARCT, the Royal Conservatory of Music’s (RCM) advanced diploma. Over three years of teaching, I’ve guided students from their very first notes all the way to RCM exam preparation, shaping every lesson around the student’s goals, pace and age.</p>
-    <p>Music is only part of what I offer. I also speak French, and my engineering training gives me a strong foundation in math, science and physics, so I can break down tough ideas clearly and build real confidence. Whether you want to play your favourite tunes on the ukulele, succeed in a music exam or get ahead in class, I’ll build a plan that gets you there. Students of all ages are welcome.</p>
+    <p>Music is only part of what I offer. I also speak French, and my engineering training gives me a strong foundation in math and science, so I can break down tough ideas clearly and build real confidence. Whether you want to play your favourite tunes on the ukulele, succeed in a music exam or get ahead in class, I’ll build a plan that gets you there. Students of all ages are welcome.</p>
     <ul class="facts"><li>ARCT piano level with RCM</li><li>3 years of teaching experience</li><li>Mechanical Engineering, University of Waterloo</li><li>Fluent in French</li></ul>
     <div class="rcm"><h3>What is the RCM?</h3><p>The Royal Conservatory of Music (RCM) is a Canadian music education organization. Its graded levels, from Preparatory to Level 10, are a widely used way to track progress on an instrument, with an exam at each level. The ARCT (Associate of The Royal Conservatory) is the advanced diploma that follows Level 10.</p></div>
   </div>
@@ -230,9 +230,8 @@ music:{art:'m',note:"You’ll need your own instrument for music lessons.",items
 school:{art:'s',note:"Lessons come to your home.",items:[
 ["French","Conversation practice, grammar and homework help with a French speaker, for beginners and up."],
 ["Math","Step-by-step help until the ideas click, so you understand the why and not just the answers."],
-["Science","Clear explanations and practice for school science courses, from homework to test preparation."],
-["Physics","Concepts and problem solving explained clearly, taught by a mechanical engineering student."]]}};
-var ARTS={m:document.getElementById("artbox").innerHTML,s:`<svg class="art" viewBox="0 0 320 110" role="img" aria-label="Illustration of a French greeting, an atom and math and physics formulas">
+["Sciences","Clear explanations and practice in biology, chemistry and physics, from homework help to test preparation."]]}};
+var ARTS={m:document.getElementById("artbox").innerHTML,s:`<svg class="art" viewBox="0 0 320 110" role="img" aria-label="Illustration of a French greeting, an atom and math and science formulas">
 <rect class="s" x="8" y="14" width="112" height="46" rx="14"/><path class="s" d="M30 58L24 78L50 58Z"/><text x="64" y="45" font-size="20" text-anchor="middle" style="fill:#14213d">Bonjour!</text>
 <g transform="translate(180 62)"><ellipse class="la" rx="36" ry="12"/><ellipse class="la" rx="36" ry="12" transform="rotate(60)"/><ellipse class="la" rx="36" ry="12" transform="rotate(120)"/><circle class="a" r="6"/></g>
 <text x="238" y="48" font-size="28">π r²</text><text x="238" y="90" font-size="22">F = ma</text></svg>`};
